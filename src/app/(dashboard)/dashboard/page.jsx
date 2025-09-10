@@ -12,6 +12,7 @@ import { patients } from '@/lib/patients';
 import { doctors } from '@/lib/doctors';
 import { appointments } from '@/lib/appointments';
 import { billing } from '@/lib/billing';
+import AppointmentCalendar from '@/components/AppointmentCalendar';
 
 export default function DashboardPage() {
   const [stats, setStats] = useState({
@@ -53,7 +54,7 @@ export default function DashboardPage() {
     },
     {
       title: 'Total Revenue',
-      value: `$${stats.totalRevenue.toLocaleString()}`,
+      value: `${stats.totalRevenue.toLocaleString()}`,
       icon: CurrencyDollarIcon
     }
   ];
@@ -75,7 +76,9 @@ export default function DashboardPage() {
         ))}
       </div>
 
-      {/* Add more dashboard sections here */}
+      <div className="mt-8">
+        <AppointmentCalendar appointments={appointments} />
+      </div>
     </div>
   );
 }

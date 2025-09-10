@@ -20,6 +20,8 @@ const navigation = [
   { name: 'Patients', href: '/patients', icon: UserGroupIcon },
   { name: 'Doctors', href: '/doctors', icon: UserMdIcon },
   { name: 'Appointments', href: '/appointments', icon: CalendarIcon },
+  { name: 'Biochemistry', href: '/biochemistry', icon: DocumentChartBarIcon },
+  { name: 'Pregnancy', href: '/pregnancy', icon: DocumentChartBarIcon },
   { name: 'Billing', href: '/billing', icon: CreditCardIcon },
   { name: 'Discharge Bill', href: '/discharge-bill', icon: ReceiptRefundIcon },
   { name: 'Bed Master', href: '/bed-master', icon: DocumentChartBarIcon },
@@ -41,6 +43,7 @@ const navigation = [
   { name: 'Whole Abdomen Male', href: '/whole-abdomen-male', icon: DocumentChartBarIcon },
   { name: 'Birth Certificate', href: '/birth-certificate', icon: DocumentTextIcon },
   { name: 'Death Certificate', href: '/death-certificate', icon: ClipboardDocumentIcon },
+  { name: 'Kitchen', href: '/kitchen', icon: DocumentChartBarIcon },
   { name: 'Settings', href: '/settings', icon: CogIcon },
 ];
 
